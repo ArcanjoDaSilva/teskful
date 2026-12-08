@@ -4,7 +4,7 @@ let nomeTarefa = "";
 let tarefaExistente = "";
 let estado = "Pendente";
 
-// ADICIONAR TAREFA
+// ADICIONAR TAREF
 
 nomeTarefa = prompt("Digite o nome da tarefa que deseja adicionar:");
 
